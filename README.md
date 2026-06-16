@@ -1,5 +1,7 @@
 # ☕ Coffee Shop Sales Dashboard
+## 📷 Dashboard Preview
 
+![Dashboard](IMG-20260616-WA0006.jpg)
 An interactive Coffee Shop Sales Dashboard built using Excel, Power Query, Pivot Tables, Pivot Charts, and Slicers.
 
 ---
